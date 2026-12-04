@@ -1,0 +1,6 @@
+motor/assets/gsap.min.js
+reels/*/final/
+reels/*/edicion/*.wav
+reels/*/edicion/_trabajo_2d/*
+!reels/*/edicion/_trabajo_2d/escena.py
+.DS_Store
