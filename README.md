@@ -12,8 +12,8 @@ Claude Code escribe el guion, pone la voz, anima cada escena con dos personajes 
 - Unos 2 GB libres (Whisper, el programa que escucha la voz, se descarga la primera vez).
 
 ## Empezar (10 minutos)
-1. Descarga la carpeta y ábrela en la Terminal.
-2. Ejecuta `./instalar.sh`. Instala ffmpeg, uv y Node si faltan (con Homebrew) y descarga GSAP.
+1. Descarga la carpeta: botón verde **Code → Download ZIP** (y descomprímela), o en la Terminal `git clone https://github.com/anieto9366-creator/kit-reels-2d.git`.
+2. Abre la carpeta en la Terminal y ejecuta `zsh instalar.sh`. Instala ffmpeg, uv y Node si faltan (con Homebrew) y descarga GSAP.
 3. Escribe `claude` para abrir Claude Code en esta carpeta y dile:
    > Haz el reel de ejemplo para probar que todo funciona.
 4. Cuando lo veas en `reels/ejemplo_noticiero/final/reel.mp4`, pide el tuyo:
